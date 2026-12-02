@@ -285,7 +285,7 @@ async def _handle_message(phone: str, text: str) -> None:
         try:
             whatsapp.send_text(
                 phone=phone,
-                text="Произошла ошибка. Пожалуйста, попробуйте позже или обратитесь к менеджеру.",
+                text="Sorry, an error occurred. Please try again or contact our manager.",
             )
         except Exception:
             pass
