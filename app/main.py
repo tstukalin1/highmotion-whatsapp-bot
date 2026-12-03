@@ -225,10 +225,11 @@ async def verify_webhook(
 async def receive_message(request: Request, background_tasks: BackgroundTasks, db: Session = Depends(get_db)):
     body_bytes = await request.body()
 
-    # Signature verification
-    signature = request.headers.get("X-Hub-Signature-256", "")
-    if not whatsapp.verify_signature(body_bytes, signature):
-        raise HTTPException(status_code=401, detail="Invalid signature")
+    # Signature verification (skip in DEV_MODE for easier testing)
+    if not settings.DEV_MODE:
+        signature = request.headers.get("X-Hub-Signature-256", "")
+        if not whatsapp.verify_signature(body_bytes, signature):
+            raise HTTPException(status_code=401, detail="Invalid signature")
 
     try:
         data = json.loads(body_bytes)
