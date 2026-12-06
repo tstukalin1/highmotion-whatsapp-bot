@@ -19,7 +19,8 @@ from app.config import settings
 
 logger = logging.getLogger(__name__)
 
-QR_DIR = Path(__file__).parent.parent / "qr_images"
+_base = Path(settings.DATA_DIR) if settings.DATA_DIR else Path(__file__).parent.parent
+QR_DIR = _base / "qr_images"
 
 
 def _ensure_dir() -> None:

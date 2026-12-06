@@ -45,6 +45,10 @@ class Settings(BaseSettings):
     # ── Database ──────────────────────────────────────────────────────────────
     DATABASE_URL: str = "sqlite:///./whatsapp_bot.db"
 
+    # ── Persistent storage directory (set to a mounted volume path in prod) ──
+    # e.g. DATA_DIR=/data on Railway with a volume mounted at /data
+    DATA_DIR: str = ""
+
     # ── Payments ──────────────────────────────────────────────────────────────
     PAYMENT_CONFIRMATION_MODE: str = "manual"  # "auto" | "manual"
     PAYMENT_WEBHOOK_SECRET: str = "<<PAYMENT_WEBHOOK_SECRET>>"

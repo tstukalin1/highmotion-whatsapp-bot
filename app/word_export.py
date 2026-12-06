@@ -22,11 +22,13 @@ from docx import Document
 from docx.shared import Pt, RGBColor
 from sqlalchemy.orm import Session
 
+from app.config import settings
 from app.models import Booking, Client, Package
 
 logger = logging.getLogger(__name__)
 
-BOOKINGS_DIR = Path(__file__).parent.parent / "bookings"
+_base = Path(settings.DATA_DIR) if settings.DATA_DIR else Path(__file__).parent.parent
+BOOKINGS_DIR = _base / "bookings"
 
 # Map file path -> threading lock (created on first access)
 _file_locks: dict[str, threading.Lock] = {}
