@@ -1,13 +1,13 @@
 [
   {
     "id": 1,
-    "name": "Desert Safari (Evening)",
-    "description": "Classic evening desert safari in the Red Dunes of Dubai. Dune bashing, camel ride, BBQ dinner at the camp, live entertainment.",
+    "name": "Desert Safari (Evening) — Sharing Car",
+    "description": "Classic evening desert safari in the Red Dunes of Dubai. Dune bashing, camel ride, BBQ dinner at the camp, live entertainment. Shared vehicle with other guests.",
     "price": 199,
     "capacity": 7,
     "duration_hours": 8,
     "includes": [
-      "Hotel pickup & drop-off",
+      "Hotel pickup & drop-off (sharing car)",
       "Dune bashing in 4x4",
       "Camel ride",
       "BBQ dinner",
@@ -18,13 +18,30 @@
   },
   {
     "id": 2,
-    "name": "Morning Safari",
-    "description": "Early morning desert safari with sunrise views over the red dunes. Sandboarding, quad ride, light breakfast.",
-    "price": 199,
+    "name": "Desert Safari (Evening) — Private Car",
+    "description": "Classic evening desert safari in the Red Dunes of Dubai in a private vehicle. Dune bashing, camel ride, BBQ dinner at the camp, live entertainment. Price: 950 AED for up to 2 persons; each additional person +55 AED.",
+    "price": 950,
+    "capacity": 7,
+    "duration_hours": 8,
+    "includes": [
+      "Hotel pickup & drop-off (private car)",
+      "Dune bashing in 4x4",
+      "Camel ride",
+      "BBQ dinner",
+      "Live entertainment (belly dance, tanoura show)",
+      "Soft drinks & water"
+    ],
+    "active": true
+  },
+  {
+    "id": 3,
+    "name": "Morning Safari — Private Car",
+    "description": "Early morning desert safari with sunrise views over the red dunes. Sandboarding, quad ride, light breakfast. Private car only.",
+    "price": 599,
     "capacity": 7,
     "duration_hours": 4,
     "includes": [
-      "Hotel pickup & drop-off",
+      "Hotel pickup & drop-off (private car)",
       "Dune bashing",
       "Sandboarding",
       "Light breakfast",
@@ -33,7 +50,7 @@
     "active": true
   },
   {
-    "id": 3,
+    "id": 4,
     "name": "Short Desert Safari",
     "description": "Quick desert experience — perfect for those short on time. Dune bashing and photo stop at the red dunes.",
     "price": 149,
@@ -48,7 +65,7 @@
     "active": true
   },
   {
-    "id": 4,
+    "id": 5,
     "name": "Morning Quad — Kymco 350cc",
     "description": "Solo quad biking in the morning desert. Great for beginners and intermediate riders. No driving licence required.",
     "price": 630,
@@ -56,21 +73,6 @@
     "duration_hours": 1,
     "includes": [
       "Quad bike (Kymco/Grizzly 350cc)",
-      "Safety gear",
-      "Guide",
-      "Water"
-    ],
-    "active": true
-  },
-  {
-    "id": 5,
-    "name": "Morning Quad — Polaris Sportsman 570cc",
-    "description": "Powerful solo quad biking in the morning desert for more experienced riders. No driving licence required.",
-    "price": 830,
-    "capacity": 1,
-    "duration_hours": 1,
-    "includes": [
-      "Quad bike (Polaris 570cc Sportsman)",
       "Safety gear",
       "Guide",
       "Water"
@@ -94,9 +96,9 @@
   },
   {
     "id": 7,
-    "name": "Two Hours Buggy — Polaris RZR 1000cc",
-    "description": "Extended 2-hour buggy ride for a more immersive desert experience. Can fit 1–2 riders.",
-    "price": 1699,
+    "name": "Morning Buggy — Polaris RZR 1000cc",
+    "description": "High-performance side-by-side buggy experience in the morning dunes. Can fit 1–2 riders.",
+    "price": 775,
     "capacity": 2,
     "duration_hours": 2,
     "includes": [
@@ -111,7 +113,7 @@
     "id": 8,
     "name": "Can Am Maverick X3 (2-seater)",
     "description": "Premium Can Am Maverick X3 Turbo — the ultimate desert buggy for 1–2 riders. High speed, maximum adrenaline.",
-    "price": 1250,
+    "price": 1150,
     "capacity": 2,
     "duration_hours": 1,
     "includes": [
@@ -124,28 +126,13 @@
   },
   {
     "id": 9,
-    "name": "Can Am Maverick X3 (4-seater)",
-    "description": "Premium Can Am Maverick X3 for the whole family or group — up to 4 riders. Best desert performance.",
-    "price": 1999,
-    "capacity": 4,
-    "duration_hours": 1,
-    "includes": [
-      "Can Am Maverick X3 (4-seater)",
-      "Safety gear & helmets",
-      "Guide",
-      "Water"
-    ],
-    "active": true
-  },
-  {
-    "id": 10,
     "name": "Safari + Quad Combo",
-    "description": "Best of both worlds — full evening safari with BBQ dinner plus a quad bike session in the dunes.",
+    "description": "Best of both worlds — full evening safari with BBQ dinner plus a quad bike session in the dunes. Sharing car.",
     "price": 349,
-    "capacity": 7,
+    "capacity": 3,
     "duration_hours": 9,
     "includes": [
-      "Hotel pickup & drop-off",
+      "Hotel pickup & drop-off (sharing car)",
       "Dune bashing",
       "Quad bike ride (30 min)",
       "Camel ride",
